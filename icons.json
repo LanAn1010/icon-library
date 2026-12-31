@@ -1,10 +1,5 @@
 {
   "name": "LanAn1010/icon-library",
   "description": "Generated icon index",
-  "icons": [
-    {
-      "name": "icon-1",
-      "url": "https://raw.githubusercontent.com/LanAn1010/icon-library/main/icon/icon-1.png"
-    }
-  ]
+  "icons": []
 }
